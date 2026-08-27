@@ -1,0 +1,131 @@
+{
+  "baseline": {
+    "completeness_mean": 0.6367193362193361,
+    "coverage_mean": 0.0,
+    "entity_recall_mean": 0.0,
+    "faithfulness_mean": 0.8947999999999999,
+    "support_rate_mean": 0.0,
+    "numeric_fidelity_mean": 0.474,
+    "hallucination_rate_mean": 0.0,
+    "f1_mean": 0.722129292243218,
+    "n_samples": 50,
+    "refusal_count": 0,
+    "by_category": {
+      "museum_info": {
+        "completeness": 0.5372727272727273,
+        "faithfulness": 0.884,
+        "hallucination": 0.0
+      },
+      "visit_info": {
+        "completeness": 0.5104166666666666,
+        "faithfulness": 0.8916666666666666,
+        "hallucination": 0.0
+      },
+      "artifacts": {
+        "completeness": 0.6056216931216931,
+        "faithfulness": 0.8900000000000001,
+        "hallucination": 0.0
+      },
+      "crafts": {
+        "completeness": 0.7226190476190476,
+        "faithfulness": 0.8400000000000001,
+        "hallucination": 0.0
+      },
+      "exhibitions": {
+        "completeness": 0.7195767195767195,
+        "faithfulness": 0.9,
+        "hallucination": 0.0
+      },
+      "persons": {
+        "completeness": 0.6838095238095239,
+        "faithfulness": 0.8799999999999999,
+        "hallucination": 0.0
+      },
+      "services": {
+        "completeness": 0.8392857142857143,
+        "faithfulness": 0.9833333333333334,
+        "hallucination": 0.0
+      },
+      "out_of_scope": {
+        "completeness": 0.5,
+        "faithfulness": 0.9333333333333332,
+        "hallucination": 0.0
+      }
+    }
+  },
+  "optimized_v5": {
+    "completeness_mean": 0.7664415584415584,
+    "coverage_mean": 0.0,
+    "entity_recall_mean": 0.0,
+    "faithfulness_mean": 0.9880000000000001,
+    "support_rate_mean": 0.0,
+    "numeric_fidelity_mean": 0.94,
+    "hallucination_rate_mean": 0.0,
+    "f1_mean": 0.8422893997378351,
+    "n_samples": 50,
+    "refusal_count": 0,
+    "by_category": {
+      "museum_info": {
+        "completeness": 0.41584415584415585,
+        "faithfulness": 0.96,
+        "hallucination": 0.0
+      },
+      "visit_info": {
+        "completeness": 0.8020833333333333,
+        "faithfulness": 0.95,
+        "hallucination": 0.0
+      },
+      "artifacts": {
+        "completeness": 0.8116402116402117,
+        "faithfulness": 1.0,
+        "hallucination": 0.0
+      },
+      "crafts": {
+        "completeness": 0.8178571428571428,
+        "faithfulness": 1.0,
+        "hallucination": 0.0
+      },
+      "exhibitions": {
+        "completeness": 0.861111111111111,
+        "faithfulness": 0.9666666666666667,
+        "hallucination": 0.0
+      },
+      "persons": {
+        "completeness": 0.7838095238095238,
+        "faithfulness": 1.0,
+        "hallucination": 0.0
+      },
+      "services": {
+        "completeness": 0.9375,
+        "faithfulness": 1.0,
+        "hallucination": 0.0
+      },
+      "out_of_scope": {
+        "completeness": 0.5,
+        "faithfulness": 1.0,
+        "hallucination": 0.0
+      }
+    }
+  },
+  "delta": {
+    "completeness_mean": 0.1297222222222223,
+    "coverage_mean": 0.0,
+    "entity_recall_mean": 0.0,
+    "faithfulness_mean": 0.09320000000000017,
+    "support_rate_mean": 0.0,
+    "numeric_fidelity_mean": 0.46599999999999997,
+    "hallucination_rate_mean": 0.0,
+    "f1_mean": 0.12016010749461714,
+    "n_samples": 0,
+    "refusal_count": 0
+  },
+  "config": {
+    "retrieval": "embedding_bge_m3",
+    "embedding_model": "BAAI/bge-m3",
+    "chat_model": "Qwen/Qwen2.5-7B-Instruct",
+    "baseline_temperature": 0.7,
+    "optimized_temperature": 0.2,
+    "post_check": true,
+    "fixed_baseline": true
+  }
+}
